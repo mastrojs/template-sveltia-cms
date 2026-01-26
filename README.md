@@ -1,7 +1,7 @@
 # Mastro Template Sveltia CMS
 
 This is a TypeScript template for [Mastro](https://mastrojs.github.io)
-when using [Deno](https://deno.com/) with the git-based [Sveltia CMS](https://github.com/sveltia/sveltia-cms) ([alpha docs](https://sveltia-cms-site.pages.dev/)).
+when using [Deno](https://deno.com/) with the git-based [Sveltia CMS](https://github.com/sveltia/sveltia-cms).
 
 To start, click the green button **Use this template** on the top right, select **Create a new repository** and choose a name for your project. (To deploy to GitHub Pages for free, your repo needs to be public.)
 
