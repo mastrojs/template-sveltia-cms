@@ -1,49 +1,12 @@
-# Mastro Template Sveltia CMS
+# Use [Mastro](https://mastrojs.github.io) with [Sveltia](https://sveltiacms.app/) – a git-based CMS
 
-This is a TypeScript template for [Mastro](https://mastrojs.github.io)
-when using [Deno](https://deno.com/) with the git-based [Sveltia CMS](https://github.com/sveltia/sveltia-cms).
+[Install Mastro](https://mastrojs.github.io/docs/getting-started/):
 
-To start, click the green button **Use this template** on the top right, select **Create a new repository** and choose a name for your project. (To deploy to GitHub Pages for free, your repo needs to be public.)
-
-
-## Deploy
-
-Finally, you'll also want to [Publish your website to GitHub Pages](https://mastrojs.github.io/guide/publish-website/) or another [static site host](https://mastrojs.github.io/guide/deploy/#deploy-static-site-with-ci%2Fcd).
-
-Change the `backend` -> `repo` field in [`config.yml`](routes/admin/config.yml) to your actual `my-user/my-repo` (the values from `https://github.com/my-user/my-repo`).
-
-### Deploy to a subdirectory (e.g. GitHub Pages)
-
-If your site is at a URL like `https://my-user.github.io/my-repo` you'll want to adjust the [`config.yml`](routes/admin/config.yml) to:
-
-```yaml
-public_folder: /my-repo/media
+```sh
+pnpm create @mastrojs/mastro@latest
 ```
 
-where `my-repo` is your actual repository name.
+The above command will prompt you for a folder name to create. After that:
 
-
-## Run locally
-
-    deno task start
-
-and open <http://localhost:8000> and/or <http://localhost:8000/admin/> in your browser, or see
-[install instructions](https://mastrojs.github.io/guide/cli-install/#setup-local-development-server).
-
-To generate the whole static site (this will create a `generated` folder):
-
-    deno task generate
-
-This template uses [Deno](https://deno.com/) (which is recommended), but you can also use Node.js or Bun: replace the `deno.json` with a `package.json`, and adjust the `server.ts` as seen in the [Node.js template](https://github.com/mastrojs/template-basic-node) or [Bun template](https://github.com/mastrojs/template-basic-bun) respectively.
-
-
-## 🚀 Next steps
-
-To learn more about Mastro and building websites,
-[follow the guide](https://mastrojs.github.io/guide/).
-
-For a condensed overview of the Mastro web framework and static site generator, consult the [Mastro Docs](https://mastrojs.github.io/docs/).
-
-To make sure you're using the latest Mastro packages:
-
-    deno update --latest "@mastrojs/*"
+1. Select the `blog` template, then
+2. Select `Add Sveltia CMS`.
